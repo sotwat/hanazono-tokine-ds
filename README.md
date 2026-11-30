@@ -32,7 +32,7 @@ macOS Apple Silicon / OpenUtau AU v0.1.576.0で、修正版の再合成・再生
 
 ## 利用条件とクレジット
 
-非商用の歌唱作品への利用・公開が可能です。作品に「歌唱：花園トキネDS」と表記してください。花園トキネのモデル・辞書・アイコンの改変や再配布は許可していません。商用利用は事前相談が必要です。詳細はTERMS.mdをご確認ください。
+非商用の歌唱作品の制作・公開に加え、花園トキネDSの歌声を使った楽曲をYouTubeなどの投稿・配信サービスで事前相談なしで収益化できます。作品に「歌唱：花園トキネDS」と表記してください。販売、有償受注、広告素材としての使用などは事前に配布者へ相談してください。花園トキネのモデル・辞書・アイコンの改変や再配布は許可していません。詳細は[最新の利用規約](https://github.com/sotwat/hanazono-tokine-ds/blob/main/TERMS.md)をご確認ください。
 
 声・キャラクターは花園トキネ。補助学習データのNIT SONG070 F001はHTS Working Group / Nagoya Institute of Technology（CC BY 3.0）、ボコーダーのPC-NSF-HiFiGAN 2025.02はOpenVPI Community（CC BY-NC-SA 4.0）によるものです。WORLD・diffsptk由来の処理も含みます。第三者素材にはそれぞれのライセンスが適用されます。THIRD_PARTY.md、dsvocoder/NOTICE.txt、licensesをご確認ください。
 
