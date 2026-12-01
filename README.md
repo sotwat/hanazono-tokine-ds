@@ -2,15 +2,17 @@
 
 OpenUtau向けの日本語DiffSinger歌声音源です。修正済み録音への差し替えと追加素材を使った学習更新に加え、ロングトーンの歪み・途中の音量の膨らみ・母音接続・子音の発音を調整しました。2026年11月16日にMacへ反映した音量補正を含みます。
 
-[最新版の配布ZIP](https://github.com/sotwat/hanazono-tokine-ds/releases/latest) · [v1.4.0の変更点](https://github.com/sotwat/hanazono-tokine-ds/releases/tag/v1.4.0)
+[最新版の配布ZIP](https://github.com/sotwat/hanazono-tokine-ds/releases/latest) · [v1.4.1の変更点](https://github.com/sotwat/hanazono-tokine-ds/releases/tag/v1.4.1)
 
 ## ダウンロードと導入
 
-`HanazonoTokineDS-v1.4.0.zip` をOpenUtauの「ツール」→「音源をインストール」から読み込んでください。再起動後、歌手「花園トキネDS v1.4.0」、フォネマイザ「DIFFS JA」、レンダラー「DIFFSINGER」を選びます。Pythonや追加プラグインは不要です。
+`HanazonoTokineDS-v1.4.1.zip` をOpenUtauの「ツール」→「音源をインストール」から読み込んでください。再起動後、歌手「花園トキネDS v1.4.1」、フォネマイザ「DIFFS JA」、レンダラー「DIFFSINGER」を選びます。Pythonや追加プラグインは不要です。
 
 旧版とは別の歌手名で登録されます。既存の曲で使う場合は、トラックの歌手を新版へ変更してください。他のUTAU音源を削除する必要はありません。
 
 ## 変更点
+
+- G5付近で「あ」を長く伸ばすときの二重アタックを抑え、持続中の倍音の細かな揺れを軽減しました。
 
 - 歌声の波形生成にChiaki Vocoder 2026.11.1を採用し、既存の発音・持続音の補正に接続しました。
 - 歌詞に `AP` と入力した短いノートでブレスを入れられます。`SP` は休止です。
@@ -27,7 +29,7 @@ OpenUtau向けの日本語DiffSinger歌声音源です。修正済み録音へ�
 
 ## 確認範囲と制限
 
-v1.4.0はmacOS Apple Silicon上のONNX Runtimeで合成、ブレスと休止、モデルと設定の整合性を検査しています。v1.4.0のOpenUtau実画面での導入・再生、およびWindows・Linuxでの動作は未確認です。高音のロングトーンではザラつきが残ることがあります。
+v1.4.1はmacOS Apple Silicon上のONNX Runtimeで合成、ブレスと休止、モデルと設定の整合性を検査しています。v1.4.1のOpenUtau実画面での導入・再生、およびWindows・Linuxでの動作は未確認です。高音のロングトーンではザラつきが残ることがあります。
 
 同梱の音響モデル・長さモデル・ボコーダー・辞書・設定を一式で使用してください。音響モデルとボコーダーの間で複数のmelと制御情報を渡す構成のため、対応しないソフトでは動作しません。従来版より合成時間とメモリー使用量が増える場合があります。
 
