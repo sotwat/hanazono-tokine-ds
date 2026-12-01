@@ -2,15 +2,18 @@
 
 OpenUtau向けの日本語DiffSinger歌声音源です。修正済み録音への差し替えと追加素材を使った学習更新に加え、ロングトーンの歪み・途中の音量の膨らみ・母音接続・子音の発音を調整しました。2026年11月16日にMacへ反映した音量補正を含みます。
 
-[最新版の配布ZIP](https://github.com/sotwat/hanazono-tokine-ds/releases/latest) · [v1.3.1の変更点](https://github.com/sotwat/hanazono-tokine-ds/releases/tag/v1.3.1)
+[最新版の配布ZIP](https://github.com/sotwat/hanazono-tokine-ds/releases/latest) · [v1.4.0の変更点](https://github.com/sotwat/hanazono-tokine-ds/releases/tag/v1.4.0)
 
 ## ダウンロードと導入
 
-`HanazonoTokineDS-v1.3.1.zip` をOpenUtauの「ツール」→「音源をインストール」から読み込んでください。再起動後、歌手「花園トキネDS v1.3.1」、フォネマイザ「DIFFS JA」、レンダラー「DIFFSINGER」を選びます。Pythonや追加プラグインは不要です。
+`HanazonoTokineDS-v1.4.0.zip` をOpenUtauの「ツール」→「音源をインストール」から読み込んでください。再起動後、歌手「花園トキネDS v1.4.0」、フォネマイザ「DIFFS JA」、レンダラー「DIFFSINGER」を選びます。Pythonや追加プラグインは不要です。
 
 旧版とは別の歌手名で登録されます。既存の曲で使う場合は、トラックの歌手を新版へ変更してください。他のUTAU音源を削除する必要はありません。
 
 ## 変更点
+
+- 歌声の波形生成にChiaki Vocoder 2026.11.1を採用し、既存の発音・持続音の補正に接続しました。
+- 歌詞に `AP` と入力した短いノートでブレスを入れられます。`SP` は休止です。
 
 - v1.3.0から、出力音量を最大3 dB上げました。フレーズ全体に同じ倍率を適用し、ピークに余裕がない場合は増幅を抑えます。フレーズ内の抑揚・音色・発音タイミングは維持します。
 
@@ -24,7 +27,7 @@ OpenUtau向けの日本語DiffSinger歌声音源です。修正済み録音へ�
 
 ## 確認範囲と制限
 
-macOS Apple Silicon / OpenUtau AU v0.1.576.0で、修正版の再合成・再生・波形表示を確認しています。配布時に全8 ONNXの構造とCPU読み込み、モデルと設定の一致、ZIPとSHA-256を検査しています。Windows・Linux・他のエディターは未検証です。
+v1.4.0はmacOS Apple Silicon上のONNX Runtimeで合成、ブレスと休止、モデルと設定の整合性を検査しています。v1.4.0のOpenUtau実画面での導入・再生、およびWindows・Linuxでの動作は未確認です。高音のロングトーンではザラつきが残ることがあります。
 
 同梱の音響モデル・長さモデル・ボコーダー・辞書・設定を一式で使用してください。音響モデルとボコーダーの間で複数のmelと制御情報を渡す構成のため、対応しないソフトでは動作しません。従来版より合成時間とメモリー使用量が増える場合があります。
 
@@ -34,7 +37,7 @@ macOS Apple Silicon / OpenUtau AU v0.1.576.0で、修正版の再合成・再生
 
 非商用の歌唱作品の制作・公開に加え、花園トキネDSの歌声を使った楽曲をYouTubeなどの投稿・配信サービスで事前相談なしで収益化できます。作品に「歌唱：花園トキネDS」と表記してください。販売、有償受注、広告素材としての使用などは事前に配布者へ相談してください。花園トキネのモデル・辞書・アイコンの改変や再配布は許可していません。詳細は[最新の利用規約](https://github.com/sotwat/hanazono-tokine-ds/blob/main/TERMS.md)をご確認ください。
 
-声・キャラクターは花園トキネ。補助学習データのNIT SONG070 F001はHTS Working Group / Nagoya Institute of Technology（CC BY 3.0）、ボコーダーのPC-NSF-HiFiGAN 2025.02はOpenVPI Community（CC BY-NC-SA 4.0）によるものです。WORLD・diffsptk由来の処理も含みます。第三者素材にはそれぞれのライセンスが適用されます。THIRD_PARTY.md、dsvocoder/NOTICE.txt、licensesをご確認ください。
+声・キャラクターは花園トキネ。補助学習データのNIT SONG070 F001はHTS Working Group / Nagoya Institute of Technology（CC BY 3.0）、Chiaki Vocoder 2026.11.1はChiaki.C（Apache-2.0）によるものです。WORLD・diffsptk由来の処理も含みます。第三者素材にはそれぞれのライセンスが適用されます。THIRD_PARTY.md、dsvocoder/NOTICE.txt、licensesをご確認ください。
 
 歌唱録音・歌詞・UST/VSQX・学習データ・チェックポイント・比較音声は同梱していません。
 
@@ -42,7 +45,7 @@ macOS Apple Silicon / OpenUtau AU v0.1.576.0で、修正版の再合成・再生
 
 - 声・キャラクター：花園トキネ
 - 補助学習データ：NIT SONG070 F001／HTS Working Group、Nagoya Institute of Technology（CC BY 3.0）。`NIT-SONG070-COPYING.txt` を同梱。
-- ボコーダー：OpenVPI Community／PC-NSF-HiFiGAN 2025.02（CC BY-NC-SA 4.0）。元の学習重みは維持し、出力に音域別補正を追加。
+- ボコーダー：Chiaki.C／Chiaki Vocoder 2026.11.1（Apache-2.0）。
 - サムライハートの参照UST：968103
 - ノーダウトの参照UST：いろあい
 - staple stableの参照UST：ivyleaf33 (Vyx Le)。原配布の非商用条件を尊重します。

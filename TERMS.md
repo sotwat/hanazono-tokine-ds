@@ -28,7 +28,7 @@
 
 上記の制限は、配布者が権利を持つ部分に適用します。第三者素材について、そのライセンスが認める権利を制限しません。
 
-同梱のPC-NSF-HiFiGAN 2025.02はOpenVPI Communityの提供で、CC BY-NC-SA 4.0です。ボコーダー単体の利用・改変・再配布には同ライセンスが適用されます。`dsvocoder/NOTICE.txt` と https://creativecommons.org/licenses/by-nc-sa/4.0/ を確認してください。重みは無改変です。
+v1.4.0の合成に使用するChiaki Vocoder 2026.11.1はChiaki.Cの提供で、Apache License 2.0です。`dsvocoder/LICENSE` と `dsvocoder/NOTICE.txt` に詳細を記載しています。v1.3.1以前のPC-NSF-HiFiGANには、各版に記載されたOpenVPIの条件が適用されます。
 
 補助学習データNIT SONG070 F001はHTS Working Group／Nagoya Institute of Technologyの提供で、CC BY 3.0です。帰属表示と原文は `NIT-SONG070-COPYING.txt` に記載しています。原録音は同梱していません。
 

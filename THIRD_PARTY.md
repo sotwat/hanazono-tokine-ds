@@ -16,3 +16,7 @@ PC-NSF-HiFiGAN 2025.02 — OpenVPI Community、CC BY-NC-SA 4.0。
 ## 参照UST
 
 サムライハート：968103。ノーダウト：いろあい。staple stable：ivyleaf33 (Vyx Le)。staple stableの非商用条件を尊重します。Tell Your World：GowitheBeat。UST・歌詞・原録音は配布ZIPに含みません。
+
+## v1.4.0のボコーダー
+
+歌声波形の生成にChiaki.CのChiaki Vocoder 2026.11.1（Apache-2.0）を使用します。OpenUtau用ONNXをトキネの合成グラフに統合し、入力に合わせて接続とONNX演算仕様を調整しました。`dsvocoder/LICENSE`、`dsvocoder/NOTICE.txt` を同梱します。上記のOpenVPIボコーダーの説明はv1.3.1以前に対応します。

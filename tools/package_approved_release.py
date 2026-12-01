@@ -60,7 +60,7 @@ def build(source, output, version, readme):
     files = {str(p.relative_to(bank)): sha(p) for p in sorted(bank.rglob('*')) if p.is_file()}
     revision = json.loads((source / 'LOCAL_REVISION.json').read_text())
     source_revision = '2026-11-16-output-gain' if revision.get('output_gain') else '2026-10-26-ni-tsu-stability'
-    manifest = {'version': version, 'status': 'stable', 'source_revision': source_revision, 'files': files}
+    manifest = {'version': version, 'status': 'stable', 'source_revision': source_manifest.get('source_revision', source_revision), 'files': files}
     (bank / 'version.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     archive = output / f'HanazonoTokineDS-v{version}.zip'
     with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as z:
